@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+outputs/sample_online_retail.csv
+online_retail_II.xlsx
