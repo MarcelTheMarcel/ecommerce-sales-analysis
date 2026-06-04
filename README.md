@@ -4,9 +4,7 @@ A client-style performance review that turns two years of online-retail transact
 **business decisions**, not just charts. Built from a clean, reusable Python pipeline that any
 similar transactional dataset can be plugged into.
 
-> **Live dashboard:** _add your GitHub Pages link here_ → `https://<user>.github.io/<repo>/dashboard.html`
-
-![dashboard](outputs/dashboard.html)
+**▶ Live dashboard:** https://marcelthemarcel.github.io/ecommerce-sales-analysis/outputs/dashboard.html
 
 ---
 
